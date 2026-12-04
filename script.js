@@ -121,6 +121,10 @@ const translations = {
     'products.item4.title': 'Hayward',
     'products.item4.desc':
       'A later-maturing green-flesh variety known for storage and transport performance. It is suitable for longer shelf-life needs.',
+    'products.item5.title': 'Jinfu',
+    'products.item6.title': 'Ruiyu',
+    'products.item7.title': 'Huayou',
+    'products.item8.title': 'Yate',
 
     'community.hero.title': 'Zhouzhi Kiwifruit Community',
     'community.hero.subtitle':
@@ -316,6 +320,10 @@ const translations = {
     'products.item4.title': '海沃德',
     'products.item4.desc':
       '晚熟绿心品种，耐贮运表现较好，适合对货架期和运输稳定性要求较高的场景。',
+    'products.item5.title': '金福',
+    'products.item6.title': '瑞玉',
+    'products.item7.title': '华优',
+    'products.item8.title': '亚特',
 
     'community.hero.title': '周至猕猴桃社区',
     'community.hero.subtitle': '连接种植者、采购者和关注真实产地信息的人。',
